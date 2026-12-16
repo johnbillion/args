@@ -1,6 +1,6 @@
 string $after
 string $before
-string $container
+string|false $container
 string $container_aria_label
 string $container_class
 string $container_id
