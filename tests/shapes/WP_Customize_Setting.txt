@@ -1,5 +1,5 @@
 string $capability
-string $default
+mixed $default
 bool $dirty
 callable $sanitize_callback
 callable $sanitize_js_callback

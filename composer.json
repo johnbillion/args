@@ -366,7 +366,7 @@
 		"wordpress-install-dir": "vendor/wordpress/wordpress"
 	},
 	"require-dev": {
-		"ergebnis/json-printer": "3.10.0",
+		"ergebnis/json-printer": "3.11.0",
 		"humanmade/coding-standards": "1.2.1",
 		"johnbillion/falsey-assertequals-detector": "^3",
 		"phpdocumentor/reflection": "~4.0 || ~5.0",
@@ -375,7 +375,7 @@
 		"phpstan/phpstan-strict-rules": "2.0.8",
 		"phpunit/phpunit": "^9.0",
 		"roots/wordpress-core-installer": "1.100.0",
-		"roots/wordpress-full": "~7.1.0",
+		"roots/wordpress-full": "~7.2.0",
 		"szepeviktor/phpstan-wordpress": "2.0.3"
 	},
 	"funding": [
